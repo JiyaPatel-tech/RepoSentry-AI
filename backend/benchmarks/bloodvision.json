@@ -1,0 +1,168 @@
+{
+    "repository_id": 8,
+    "index_version": "ast_v2",
+    "queries": [
+        {
+            "query": "How is the BloodCellCNN convolutional neural network architecture initialized and configured?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/model.py",
+                    "symbol_name": "BloodCellCNN.__init__"
+                }
+            ]
+        },
+        {
+            "query": "How does BloodCellCNN perform forward propagation to generate predictions?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/model.py",
+                    "symbol_name": "BloodCellCNN.forward"
+                }
+            ]
+        },
+        {
+            "query": "How are blood cells detected and bounding boxes generated from an input image?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "detect_blood_cells"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "normalized_box_to_xyxy"
+                }
+            ]
+        },
+        {
+            "query": "How are bounding box areas and intersection over union calculated for blood cell detections?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "box_area_xyxy"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "calculate_box_iou"
+                }
+            ]
+        },
+        {
+            "query": "How are duplicate or overlapping blood cell detections filtered using bounding box information?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "filter_detections"
+                }
+            ]
+        },
+        {
+            "query": "How does the system generate segmentation masks for detected blood cells using SAM?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "segment_detection"
+                }
+            ]
+        },
+        {
+            "query": "How are segmentation masks converted into COCO polygon annotations?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "mask_to_coco_polygon"
+                }
+            ]
+        },
+        {
+            "query": "What is the end-to-end pipeline for processing a blood cell image, including detection, filtering, segmentation and annotation generation?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "process_single_image"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "detect_blood_cells"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "filter_detections"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "segment_detection"
+                },
+                {
+                    "file_path": "src/batch_segmentation.py",
+                    "symbol_name": "mask_to_coco_polygon"
+                }
+            ]
+        },
+        {
+            "query": "How does CellCropDataset load cropped blood cell images, labels and individual training samples?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/dataset.py",
+                    "symbol_name": "CellCropDataset.__init__"
+                },
+                {
+                    "file_path": "src/dataset.py",
+                    "symbol_name": "CellCropDataset.__getitem__"
+                },
+                {
+                    "file_path": "src/dataset.py",
+                    "symbol_name": "CellCropDataset.__len__"
+                }
+            ]
+        },
+        {
+            "query": "How are training and validation DataLoaders constructed with image transformations and class weights?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/dataset.py",
+                    "symbol_name": "build_dataloaders"
+                }
+            ]
+        },
+        {
+            "query": "How does the training loop execute one epoch, calculate loss and update model parameters?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/train.py",
+                    "symbol_name": "train_one_epoch"
+                }
+            ]
+        },
+        {
+            "query": "In src/train.py, how does the evaluate function run the model on validation batches, calculate validation loss, generate class predictions, and compute accuracy, macro precision, macro recall and macro F1 score?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/train.py",
+                    "symbol_name": "evaluate"
+                }
+            ]
+        },
+        {
+            "query": "How does the main training workflow coordinate model initialization, training, evaluation, checkpointing and early stopping?",
+            "relevance_type": "function",
+            "relevant_functions": [
+                {
+                    "file_path": "src/train.py",
+                    "symbol_name": "main"
+                }
+            ]
+        }
+    ]
+}

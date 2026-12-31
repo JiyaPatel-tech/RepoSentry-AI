@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local databases and backups
+*.dump
+*.sql
+*.sqlite3
+*.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local repository clones and ingestion data
+backend/data/
+
+# Local generated artifacts
+backend/uploads/
+backend/temp/
+
+# Old application backup
+backend/app_backup/
+
+# Historical implementation snapshots
+backend/app/**/*_before_*.py
+
+# Database exports and snapshots
+*.dump
+*.sql
+
+# Runtime logs
+*.log
+
+# Temporary database and model inspection scripts
+backend/inspect_*.py
+backend/update_test_schema.py
+backend/verify_*.py
+
+# Local configuration backups
+*.backup

@@ -1,0 +1,158 @@
+{
+    "repository_id": 5,
+    "index_version": "legacy",
+    "queries_evaluated": 10,
+    "mean_recall_at_k": 0.9,
+    "mean_mrr": 0.95,
+    "mean_ndcg_at_k": 0.8877215315338048,
+    "average_latency_seconds": 17.188319600000977,
+    "query_results": [
+        {
+            "query": "How does HTTPBasicAuth encode username and password?",
+            "relevance_type": "file",
+            "retrieved_count": 4,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 29.270076400018297,
+            "retrieved": [
+                "src/requests/auth.py",
+                "src/requests/sessions.py",
+                "src/requests/models.py",
+                "src/requests/adapters.py"
+            ]
+        },
+        {
+            "query": "How are cookies stored and managed across sessions?",
+            "relevance_type": "file",
+            "retrieved_count": 1,
+            "relevant_count": 2,
+            "recall_at_k": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.6131471927654584,
+            "latency_seconds": 19.401689700083807,
+            "retrieved": [
+                "src/requests/sessions.py"
+            ]
+        },
+        {
+            "query": "How does Requests handle HTTP redirects?",
+            "relevance_type": "file",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 18.923002999974415,
+            "retrieved": [
+                "src/requests/sessions.py",
+                "src/requests/status_codes.py",
+                "src/requests/api.py"
+            ]
+        },
+        {
+            "query": "How is SSL certificate verification configured?",
+            "relevance_type": "file",
+            "retrieved_count": 2,
+            "relevant_count": 2,
+            "recall_at_k": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.6131471927654584,
+            "latency_seconds": 11.3608667999506,
+            "retrieved": [
+                "src/requests/adapters.py",
+                "src/requests/sessions.py"
+            ]
+        },
+        {
+            "query": "How are URL query parameters encoded?",
+            "relevance_type": "file",
+            "retrieved_count": 4,
+            "relevant_count": 2,
+            "recall_at_k": 1.0,
+            "mrr": 0.5,
+            "ndcg_at_k": 0.6509209298071326,
+            "latency_seconds": 21.63224830001127,
+            "retrieved": [
+                "src/requests/auth.py",
+                "src/requests/models.py",
+                "src/requests/api.py",
+                "src/requests/utils.py"
+            ]
+        },
+        {
+            "query": "How are HTTP request headers and request bodies prepared?",
+            "relevance_type": "file",
+            "retrieved_count": 2,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 17.854773300001398,
+            "retrieved": [
+                "src/requests/models.py",
+                "src/requests/sessions.py"
+            ]
+        },
+        {
+            "query": "How does Requests manage connection pooling?",
+            "relevance_type": "file",
+            "retrieved_count": 1,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 16.39040280005429,
+            "retrieved": [
+                "src/requests/adapters.py"
+            ]
+        },
+        {
+            "query": "How are HTTP exceptions and connection errors handled?",
+            "relevance_type": "file",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 11.866710499976762,
+            "retrieved": [
+                "src/requests/exceptions.py",
+                "src/requests/adapters.py",
+                "src/requests/models.py"
+            ]
+        },
+        {
+            "query": "How are request and response hooks implemented?",
+            "relevance_type": "file",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 14.331110800034367,
+            "retrieved": [
+                "src/requests/hooks.py",
+                "src/requests/sessions.py",
+                "src/requests/models.py"
+            ]
+        },
+        {
+            "query": "Where are HTTP status code constants defined?",
+            "relevance_type": "file",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 10.852314399904571,
+            "retrieved": [
+                "src/requests/status_codes.py",
+                "src/requests/models.py",
+                "src/requests/sessions.py"
+            ]
+        }
+    ],
+    "top_k": 5
+}

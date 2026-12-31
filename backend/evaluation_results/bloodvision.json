@@ -1,0 +1,280 @@
+{
+    "repository_id": 8,
+    "index_version": "ast_v2",
+    "queries_evaluated": 13,
+    "mean_recall_at_k": 0.8102564102564103,
+    "mean_mrr": 1.0,
+    "mean_ndcg_at_k": 0.8488256397559453,
+    "average_latency_seconds": 12.100328053849248,
+    "query_results": [
+        {
+            "query": "How is the BloodCellCNN convolutional neural network architecture initialized and configured?",
+            "relevance_type": "function",
+            "retrieved_count": 1,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 16.39012580004055,
+            "retrieved": [
+                [
+                    "src/model.py",
+                    "BloodCellCNN.__init__"
+                ]
+            ]
+        },
+        {
+            "query": "How does BloodCellCNN perform forward propagation to generate predictions?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 14.50234929996077,
+            "retrieved": [
+                [
+                    "src/model.py",
+                    "BloodCellCNN.forward"
+                ],
+                [
+                    "src/model.py",
+                    "BloodCellCNN.__init__"
+                ]
+            ]
+        },
+        {
+            "query": "How are blood cells detected and bounding boxes generated from an input image?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 2,
+            "recall_at_k": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.6131471927654584,
+            "latency_seconds": 27.474986200104468,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "detect_blood_cells"
+                ],
+                [
+                    "src/llm_auditor_agent.py",
+                    "select_tool_with_llm"
+                ]
+            ]
+        },
+        {
+            "query": "How are bounding box areas and intersection over union calculated for blood cell detections?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 2,
+            "recall_at_k": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.6131471927654584,
+            "latency_seconds": 11.312235100078396,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "calculate_box_iou"
+                ],
+                [
+                    "src/llm_auditor_agent.py",
+                    "select_tool_with_llm"
+                ]
+            ]
+        },
+        {
+            "query": "How are duplicate or overlapping blood cell detections filtered using bounding box information?",
+            "relevance_type": "function",
+            "retrieved_count": 1,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 10.88192119996529,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "filter_detections"
+                ]
+            ]
+        },
+        {
+            "query": "How does the system generate segmentation masks for detected blood cells using SAM?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 9.727886999957263,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "segment_detection"
+                ],
+                [
+                    "src/batch_segmentation.py",
+                    "process_single_image"
+                ]
+            ]
+        },
+        {
+            "query": "How are segmentation masks converted into COCO polygon annotations?",
+            "relevance_type": "function",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 7.8785528999287635,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "mask_to_coco_polygon"
+                ],
+                [
+                    "src/auditor_tools.py",
+                    "analyze_segmentation_areas"
+                ],
+                [
+                    "src/batch_segmentation.py",
+                    "process_single_image"
+                ]
+            ]
+        },
+        {
+            "query": "What is the end-to-end pipeline for processing a blood cell image, including detection, filtering, segmentation and annotation generation?",
+            "relevance_type": "function",
+            "retrieved_count": 1,
+            "relevant_count": 5,
+            "recall_at_k": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.3391602052736161,
+            "latency_seconds": 9.666419800021686,
+            "retrieved": [
+                [
+                    "src/batch_segmentation.py",
+                    "process_single_image"
+                ]
+            ]
+        },
+        {
+            "query": "How does CellCropDataset load cropped blood cell images, labels and individual training samples?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 3,
+            "recall_at_k": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.46927872602275644,
+            "latency_seconds": 10.284458799986169,
+            "retrieved": [
+                [
+                    "src/dataset.py",
+                    "CellCropDataset.__getitem__"
+                ],
+                [
+                    "src/dataset.py",
+                    "build_dataloaders"
+                ]
+            ]
+        },
+        {
+            "query": "How are training and validation DataLoaders constructed with image transformations and class weights?",
+            "relevance_type": "function",
+            "retrieved_count": 2,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 14.615864300052635,
+            "retrieved": [
+                [
+                    "src/dataset.py",
+                    "build_dataloaders"
+                ],
+                [
+                    "src/train.py",
+                    "main"
+                ]
+            ]
+        },
+        {
+            "query": "How does the training loop execute one epoch, calculate loss and update model parameters?",
+            "relevance_type": "function",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 9.844160899985582,
+            "retrieved": [
+                [
+                    "src/train.py",
+                    "train_one_epoch"
+                ],
+                [
+                    "src/train.py",
+                    "main"
+                ],
+                [
+                    "src/auditor_tools.py",
+                    "analyze_training_metrics"
+                ]
+            ]
+        },
+        {
+            "query": "In src/train.py, how does the evaluate function run the model on validation batches, calculate validation loss, generate class predictions, and compute accuracy, macro precision, macro recall and macro F1 score?",
+            "relevance_type": "function",
+            "retrieved_count": 4,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 7.54999269999098,
+            "retrieved": [
+                [
+                    "src/train.py",
+                    "evaluate"
+                ],
+                [
+                    "src/train.py",
+                    "main"
+                ],
+                [
+                    "src/train.py",
+                    "train_one_epoch"
+                ],
+                [
+                    "src/llm_auditor_agent.py",
+                    "format_training_metrics_report"
+                ]
+            ]
+        },
+        {
+            "query": "How does the main training workflow coordinate model initialization, training, evaluation, checkpointing and early stopping?",
+            "relevance_type": "function",
+            "retrieved_count": 3,
+            "relevant_count": 1,
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0,
+            "latency_seconds": 7.1753106999676675,
+            "retrieved": [
+                [
+                    "src/train.py",
+                    "main"
+                ],
+                [
+                    "src/llm_auditor.py",
+                    "ingest_test_results"
+                ],
+                [
+                    "src/llm_auditor_agent.py",
+                    "format_training_metrics_report"
+                ]
+            ]
+        }
+    ],
+    "top_k": 5
+}

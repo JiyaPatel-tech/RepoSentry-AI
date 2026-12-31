@@ -1,0 +1,56 @@
+﻿{
+    "repository_id": 5,
+    "index_version": "legacy",
+    "queries": [
+        {
+            "query": "How does HTTPBasicAuth encode username and password?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/auth.py"]
+        },
+        {
+            "query": "How are cookies stored and managed across sessions?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/cookies.py", "src/requests/sessions.py"]
+        },
+        {
+            "query": "How does Requests handle HTTP redirects?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/sessions.py"]
+        },
+        {
+            "query": "How is SSL certificate verification configured?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/adapters.py", "src/requests/certs.py"]
+        },
+        {
+            "query": "How are URL query parameters encoded?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/models.py", "src/requests/utils.py"]
+        },
+        {
+            "query": "How are HTTP request headers and request bodies prepared?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/models.py"]
+        },
+        {
+            "query": "How does Requests manage connection pooling?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/adapters.py"]
+        },
+        {
+            "query": "How are HTTP exceptions and connection errors handled?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/exceptions.py"]
+        },
+        {
+            "query": "How are request and response hooks implemented?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/hooks.py"]
+        },
+        {
+            "query": "Where are HTTP status code constants defined?",
+            "relevance_type": "file",
+            "relevant_files": ["src/requests/status_codes.py"]
+        }
+    ]
+}
